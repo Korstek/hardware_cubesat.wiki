@@ -5,7 +5,7 @@ _coming soon_
 ***
 # Hardware
 
-* Hardware structure
+* [Hardware structure](https://github.com/Korstek/hardware_cubesat/wiki/Hardware-structure)
 * ADCS
 * COMM
 * EPS
