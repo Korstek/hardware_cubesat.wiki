@@ -13,4 +13,4 @@ _coming soon_
 
 # General topics
 
-* Electronics in space
+* [Hardware in space](https://github.com/Korstek/hardware_cubesat/wiki/Hardware-in-space)
