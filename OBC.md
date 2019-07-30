@@ -6,3 +6,5 @@ However in case of OBC there is always room for improvement. Size of memory, ava
 
 Even bigger advantage of OBC is possibility to acquire many modules at the reasonable price what is really important, because each one of the software developers should have his own board for effective debugging.
 
+## OBC structure
+
